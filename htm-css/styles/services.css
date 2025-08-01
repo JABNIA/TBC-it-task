@@ -1,0 +1,359 @@
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 32px;
+    gap: 30px;
+    padding: 0 32px
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.heading p {
+    font-size: 18px;
+    color: var(--text-color2);
+    opacity: 0.8;
+}
+
+/* Services Grid */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.service-card {
+    background: var(--secondary-color);
+    border: 2px solid var(--primary-color);
+    border-radius: 15px;
+    padding: 25px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(107, 12, 124, 0.2);
+    border-color: var(--text-active);
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), var(--text-active));
+}
+
+.service-icon {
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.service-card > p {
+    color: var(--text-color2);
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.service-features {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.service-features li {
+    color: var(--text-color2);
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.service-features li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.service-features li:last-child {
+    border-bottom: none;
+}
+
+.service-btn {
+    width: 100%;
+    padding: 12px 20px;
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: "QuadroSquare", Arial, Helvetica, sans-serif;
+}
+
+.service-btn:hover {
+    background: var(--text-active);
+    color: var(--primary-color);
+    transform: scale(1.02);
+}
+
+/* Special Offers Section */
+.special-offers {
+    background: var(--secondary-color);
+    border: 2px solid var(--primary-color);
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.special-offers h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.offer-card {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 20px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.offer-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.offer-card h4 {
+    color: var(--primary-color);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.offer-card p {
+    color: var(--text-color2);
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.offer-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--text-active);
+    color: var(--primary-color);
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Contact Information */
+.contact-info {
+    background: var(--secondary-color);
+    border: 2px solid var(--primary-color);
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.contact-info h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.contact-item {
+    text-align: center;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.contact-item:hover h4,
+.contact-item:hover p {
+    color: var(--secondary-color);
+}
+
+.contact-item h4 {
+    color: var(--primary-color);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.contact-item p {
+    color: var(--text-color2);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        padding: 20px;
+    }
+
+    .heading h1 {
+        font-size: 32px;
+    }
+
+    .heading p {
+        font-size: 16px;
+    }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .special-offers,
+    .contact-info {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-card {
+        padding: 15px;
+    }
+
+    .service-icon {
+        font-size: 36px;
+    }
+
+    .service-card h3 {
+        font-size: 20px;
+    }
+
+    .service-btn {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+/* Animation for service cards */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.service-card {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.service-card:nth-child(1) { animation-delay: 0.1s; }
+.service-card:nth-child(2) { animation-delay: 0.2s; }
+.service-card:nth-child(3) { animation-delay: 0.3s; }
+.service-card:nth-child(4) { animation-delay: 0.4s; }
+.service-card:nth-child(5) { animation-delay: 0.5s; }
+.service-card:nth-child(6) { animation-delay: 0.6s; }
+.service-card:nth-child(7) { animation-delay: 0.7s; }
+.service-card:nth-child(8) { animation-delay: 0.8s; }
+.service-card:nth-child(9) { animation-delay: 0.9s; }
+
+/* Hover effects for contact items */
+.contact-item {
+    cursor: pointer;
+}
+
+.contact-item:hover {
+    transform: scale(1.05);
+}
+
+/* Service card specific styles */
+.service-card.loan::before {
+    background: linear-gradient(90deg, #28a745, #20c997);
+}
+
+.service-card.deposit::before {
+    background: linear-gradient(90deg, #007bff, #6610f2);
+}
+
+.service-card.transfer::before {
+    background: linear-gradient(90deg, #fd7e14, #e83e8c);
+}
+
+.service-card.cards::before {
+    background: linear-gradient(90deg, #6f42c1, #fd7e14);
+}
+
+.service-card.investment::before {
+    background: linear-gradient(90deg, #20c997, #17a2b8);
+}
+
+.service-card.insurance::before {
+    background: linear-gradient(90deg, #dc3545, #fd7e14);
+}
+
+.service-card.mobile::before {
+    background: linear-gradient(90deg, #6f42c1, #e83e8c);
+}
+
+.service-card.exchange::before {
+    background: linear-gradient(90deg, #28a745, #ffc107);
+}
+
+.service-card.consultation::before {
+    background: linear-gradient(90deg, #17a2b8, #6f42c1);
+} 

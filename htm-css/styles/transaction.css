@@ -1,0 +1,118 @@
+
+main {
+    width: 100%;
+    margin: 0 20px;
+    padding: 0 32px;
+}
+.transactions {
+    width: 100%;
+    background-color: #fff;
+    padding: 16px;
+    border: 1px solid var(--primary-color);
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.transactions__heading{
+    color: #000;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.transaction__item {
+    width: 100%;
+    height: 30px;
+    margin: 3px 0;
+    padding: 5px;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+}
+
+.transactions__header {
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.transactions__header-item {
+    width: 25%;
+    text-align: center;
+}
+
+.transactions__list {
+    width: 100%;
+    height: 500px;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    scrollbar-width: none;    
+}
+
+.transaction {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+    text-align: center;
+    border-radius: 30px;
+    color: var(--secondary-color);
+    animation: slideIn 0.9s ease forwards;
+ }
+
+
+
+.withdraw, .transfer {
+    background-color: var(--primary-color);
+}
+
+.deposit {
+    background-color: #82de6ec2;
+    color: #141414;
+}
+
+.transaction__data {
+    width: 25%;
+    height: 40px;
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+
+.transactions__title {
+    text-align: center;
+}
+
+@media (max-width: 768px){
+    main {
+        margin: auto;
+    }
+    .transactions__header-item {
+      font-size: 10px;
+    }
+
+    .transactions__heading{
+      font-size: 16px;
+    }      
+
+    .transaction__data{
+      padding: 0 5px;
+      width: 20%;
+      font-size: 10px;
+      line-clamp: 1;
+    }
+} 
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translatex(0);
+    }
+}

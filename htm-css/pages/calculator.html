@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="
+    ონლაინ ბანკი, მობილური ბანკი, საბანკო ანგარიში, ონლაინ სესხი, ალტერნატიული ბანკი, ვალუტის გაცვლა,
+    აშშ დოლარი, ევრო, გირვანქა სტერლინგი, ვირტუალური ბანკინგი, ელექტრონული ბანკინგი, alt ბანკი, ALT ბანკი,"
+    />
+    <meta
+      name="description"
+      content="ALT ბანკი არის საუკეთესო, უსაფრთხო გადაწყვეტილება თქვენი საჭიროებებისათვის, სწრაფი, მარტივი და კლიენტზე ორიენტირებული სერვისი თქვენს სამსახურში."
+    />
+    <title>ALT Bank</title>
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/calculator.css" />
+  </head>
+  <body>
+    <section class="menu">
+      <nav class="menu__nav">
+        <div>
+          <div class="user">
+            <div class="user__icon">
+              <img
+                class="user__icon"
+                src="../assets/images/user.jpg"
+                alt="User Icon"
+              />
+            </div>
+            <div class="user__info">
+              <div>
+                <span class="user__name">ვახტანგ ვახტანგიძე</span>
+              </div>
+              <div>
+                <span class="user__balance">ბალანსი: 456.78 GEL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <h2 class="menu__heading">ნავიგაცია</h2>
+        <ul class="nav__list">
+          <li class="nav__list--item"><a class="nav-link" href="../dashboard.html">🏠 მთავარი</a></li>
+          <li class="nav__list--item active"><a class="nav-link active" href="#">🧮 კალკულატორი</a></li>
+          <li class="nav__list--item"><a class="nav-link" href="./transactions.html">📊 ტრანზაქციები</a></li>
+          <li class="nav__list--item"><a class="nav-link" href="./services.html">🛠️ სერვისები</a></li>
+          <li class="nav__list--item"><a class="nav-link" href="./about.html">ℹ️ ჩვენს შესახებ</a></li>
+          <li class="nav__list--item"><a class="nav-link" href="./about.html">📞 კონტაქტი</a></li>
+          <li class="nav__list--item"><a class="nav-link" href="./profile.html">👤 პროფილი</a></li>
+        </ul>
+      </nav>
+    </section>
+    <div class="calculator__container">
+      <div class="heading">
+        <h1><span class="heading-colors">ALT</span> ბანკი კალკულატორი</h1>
+        <p style="text-align: center">
+          საუკეთესო ონლაინ ბანკინგი, სწრაფი ტრანზაქციები და დაცვული მომსახურება.
+        </p>
+      </div>
+
+      <main>
+        <section class="calculator">
+          <h1>კალკულატორი</h1>
+          <div class="calculator__wrapper">
+            <div>
+              <form action="#">
+                <div class="select__wrapper">
+                  <select class="selects">
+                    <option value="USD">USD - United States Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="JPY">JPY - Japanese Yen</option>
+                    <option value="GBP">GBP - British Pound Sterling</option>
+                    <option value="AUD">AUD - Australian Dollar</option>
+                    <option value="CAD">CAD - Canadian Dollar</option>
+                    <option value="CHF">CHF - Swiss Franc</option>
+                    <option value="CNY">CNY - Chinese Yuan</option>
+                    <option value="SEK">SEK - Swedish Krona</option>
+                    <option value="NZD">NZD - New Zealand Dollar</option>
+                    <option value="MXN">MXN - Mexican Peso</option>
+                    <option value="SGD">SGD - Singapore Dollar</option>
+                    <option value="HKD">HKD - Hong Kong Dollar</option>
+                    <option value="NOK">NOK - Norwegian Krone</option>
+                    <option value="KRW">KRW - South Korean Won</option>
+                  </select>
+                  <div class="input-amount">
+                    <input
+                      type="text"
+                      class="selects__amount-input"
+                      value="1.00"
+                    />
+                    <span>=</span>
+                    <span>2.65 ₾</span>
+                  </div>
+                </div>
+                <div class="select__wrapper">
+                  <select class="selects">
+                    <option value="XAU">XAU - Gold (Troy Ounce)</option>
+                    <option value="XAG">XAG - Silver (Troy Ounce)</option>
+                    <option value="XPT">XPT - Platinum (Troy Ounce)</option>
+                    <option value="XPD">XPD - Palladium (Troy Ounce)</option>
+                  </select>
+                  <div class="input-amount">
+                    <input
+                      type="text"
+                      class="selects__amount-input"
+                      value="1.00"
+                    />
+                    <span>=</span>
+                    <span>2500 ₾</span>
+                  </div>
+                </div>
+                <div class="select__wrapper">
+                  <select class="selects">
+                    <option value="BTC">BTC - Bitcoin</option>
+                    <option value="ETH">ETH - Ethereum</option>
+                    <option value="BNB">BNB - Binance Coin</option>
+                    <option value="SOL">SOL - Solana</option>
+                    <option value="XRP">XRP - Ripple</option>
+                    <option value="ADA">ADA - Cardano</option>
+                    <option value="DOGE">DOGE - Dogecoin</option>
+                    <option value="DOT">DOT - Polkadot</option>
+                    <option value="SHIB">SHIB - Shiba Inu</option>
+                    <option value="LTC">LTC - Litecoin</option>
+                    <option value="AVAX">AVAX - Avalanche</option>
+                    <option value="LINK">LINK - Chainlink</option>
+                  </select>
+                  <div class="input-amount">
+                    <input
+                      type="text"
+                      class="selects__amount-input"
+                      value="1.00"
+                    />
+                    <span>=</span>
+                    <span>150 000 ₾</span>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <div class="calculator__btn">
+              <button class="btn">დათვლა</button>
+            </div>
+          </div>
+
+          <h2>თანხის გადარიცხვა</h2>
+          <div class="calculator__transaction">
+            <div class="calculator__transaction-accounts">
+              <div>
+                <label for="account">გადარიცხვა - აირჩიეთ ანგარიში</label>
+                <select name="account" id="" class="selects">
+                  <option>GE29TB****456</option>
+                  <option>GE45TB****321</option>
+                  <option>GE12TB****788</option>
+                </select>
+                <label for="account">ჩარიცხვა - აირჩიეთ ანგარიში</label>
+                <select name="account" id="" class="selects">
+                  <option>GE29TB****456</option>
+                  <option>GE45TB****321</option>
+                  <option>GE12TB****788</option>
+                </select>
+              </div>
+              <div class="calculator__transaction-inputs">
+                <label class for="amount">მიუთითეთ თანხა</label>
+                <input type="number" class="number-inputs" value="1" />
+              </div>
+              <button class="btn">გადარიცხვა</button>
+            </div>
+            <h2>ვალუტის კონვერტაცია</h2>
+            <div class="currency-exchange">
+              <h4>აირჩიეთ ვალუტა</h4>
+              <div>
+                <select name="" id="" class="selects" value="USD">
+                  <option>GEL</option>
+                  <option>USD</option>
+                  <option>EUR</option>
+                  <option>GBP</option>
+                </select>
+                <span style="font-size: 32px">⇒</span>
+                <select name="" id="" class="selects" value="GEL">
+                  <option>GEL</option>
+                  <option>USD</option>
+                  <option>EUR</option>
+                  <option>GBP</option>
+                </select>
+              </div>
+              <div class="calculator__convertation-inputs">
+                <input type="number" class="number-inputs" value="1" />
+                <span>=</span>
+                <input type="number" class="number-inputs" value="2.65" />
+              </div>
+            </div>
+            <button class="btn">კონვერტაცია</button>
+          </div>
+          <div class="calculator__loan">
+            <h2>აიღე სწრაფი სესხი</h2>
+            <div class="calculator__loan-inputs">
+              <label class="loan-label" for="loan-amount"
+                >აირჩიეთ გადახდის ვადა</label
+              >
+              <div class="calculator__loan-inputs-wrapper">
+                <div>
+                  <input
+                    type="radio"
+                    name="loan-amount"
+                    id="loan-amount-3"
+                    value="3 თვე"
+                  />
+                  <label class="loan-label-period" for="loan-amount-3"
+                    ><span class="selectable selected"></span> 3 თვე 10%</label
+                  >
+                </div>
+                <div>
+                  <input
+                    type="radio"
+                    name="loan-amount"
+                    id="loan-amount-6"
+                    value="6 თვე"
+                  />
+                  <label class="loan-label-period" for="loan-amount-6"
+                    ><span class="selectable"></span> 6 თვე 12%</label
+                  >
+                </div>
+                <div>
+                  <input
+                    type="radio"
+                    name="loan-amount"
+                    id="loan-amount-12"
+                    value="12 თვე"
+                  />
+                  <label class="loan-label-period" for="loan-amount-12"
+                    ><span class="selectable"></span> 12 თვე 15%</label
+                  >
+                </div>
+                <div>
+                  <input
+                    type="radio"
+                    name="loan-amount"
+                    id="loan-amount-24"
+                    value="24 თვე"
+                  />
+                  <label class="loan-label-period" for="loan-amount-24"
+                    ><span class="selectable"></span> 24 თვე 18%</label
+                  >
+                </div>
+                <div>
+                  <input
+                    type="radio"
+                    name="loan-amount"
+                    id="loan-amount-36"
+                    value="36 თვე"
+                  />
+                  <label class="loan-label-period" for="loan-amount-36"
+                    ><span class="selectable"></span> 36 თვე 20%</label
+                  >
+                </div>
+              </div>
+              <div>
+                <label for="loan-amount">სესხის ოდენობა</label>
+                <input
+                  type="range"
+                  class="range-input"
+                  value="6000"
+                  max="15000"
+                />
+                <span>6000 ₾</span>
+              </div>
+              <button class="btn">სესხის აღება</button>v
+            </div>
+          </div>
+        </section>
+
+        <section class="widgets calc-widgets">
+          <div class="widget">
+            <h3>ვალუტის კურსები</h3>
+            <ul>
+              <li class="currency__list--headers">
+                <span>ვალუტა</span>
+                <span>ყიდვა</span>
+                <span>გაყიდვა</span>
+              </li>
+              <li class="currency">
+                <span class="currency__name">USD</span>
+                <span class="currency__rate"> 2.65 GEL </span>
+                <span class="currency__rate"> 2.7 GEL </span>
+              </li>
+              <li class="currency">
+                <span class="currency__name">EUR</span>
+                <span class="currency__rate"> 3.10 GEL </span>
+                <span class="currency__rate"> 3.15 GEL </span>
+              </li>
+              <li class="currency">
+                <span class="currency__name">GBP</span>
+                <span class="currency__rate"> 3.60 GEL </span>
+                <span class="currency__rate"> 3.65 GEL </span>
+              </li>
+            </ul>
+          </div>
+          <div class="widget">
+            <h3>ძვირფასი მეტალები</h3>
+            <ul>
+              <li>
+                <span class="metal__name gold">ოქრო</span>
+                <span class="metal__rate"> 2500.00 GEL/გრამი </span>
+              </li>
+              <li>
+                <span class="metal__name platinum">პლატინა</span>
+                <span class="metal__rate"> 1000.00 GEL/გრამი </span>
+              </li>
+              <li>
+                <span class="metal__name silver">ვერცხლი</span>
+                <span class="metal__rate"> 30.00 GEL/გრამი </span>
+              </li>
+            </ul>
+          </div>
+          <div class="widget">
+            <h3>კრიპტო ვალუტა</h3>
+            <ul>
+              <li>
+                <span class="crypto__name bitcoin">
+                  <svg
+                    width="15px"
+                    height="15px"
+                    fill="#d5a515"
+                    version="1.1"
+                    id="Layer_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    viewBox="0 0 226.777 226.777"
+                    enable-background="new 0 0 226.777 226.777"
+                    xml:space="preserve"
+                    stroke="#d5a515"
+                  >
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g
+                      id="SVGRepo_tracerCarrier"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></g>
+                    <g id="SVGRepo_iconCarrier">
+                      <g id="BTC_2_">
+                        <path
+                          d="M135.715,122.244c-2.614-1.31-8.437-3.074-15.368-3.533c-6.934-0.458-15.828,0-15.828,0v30.02c0,0,9.287,0.198,15.503-0.26 c6.21-0.458,12.621-2.027,15.826-3.795c3.203-1.766,7.063-4.513,7.063-11.379C142.911,126.428,138.332,123.552,135.715,122.244z"
+                        ></path>
+                        <path
+                          d="M116.16,104.779c5.104-0.197,10.532-1.373,14.453-3.532c3.925-2.158,6.148-5.557,6.02-10.66 c-0.134-5.102-3.532-9.418-9.287-11.186c-5.757-1.766-9.613-1.897-13.998-1.962c-4.382-0.064-8.83,0.328-8.83,0.328v27.012 C104.519,104.779,111.059,104.976,116.16,104.779z"
+                        ></path>
+                        <path
+                          d="M113.413,0C50.777,0,0,50.776,0,113.413c0,62.636,50.777,113.413,113.413,113.413s113.411-50.777,113.411-113.413 C226.824,50.776,176.049,0,113.413,0z M159.591,156.777c-8.44,5.887-17.465,6.935-21.455,7.456 c-1.969,0.259-5.342,0.532-8.959,0.744v22.738h-13.998v-22.37c-2.615,0-6.361,0-10.66,0v22.37H90.522v-22.37 c-13.852,0-27.535,0-27.535,0l2.877-16.812c0,0,5.559,0,8.371,0c2.814,0,3.989-0.261,5.166-1.372 c1.177-1.113,1.439-2.812,1.439-4.188c0-1.373,0-54.286,0-57.916c0-3.628-0.295-4.61-1.963-6.473 c-1.668-1.867-5.591-2.112-7.8-2.112c-2.207,0-8.091,0-8.091,0V61.939c0,0,13.246,0,27.535,0V39.505h13.996v22.434 c3.889,0,7.537,0,10.66,0V39.505h13.998v22.703c10.435,0.647,18.203,2.635,24.983,7.645c8.766,6.475,8.306,17.724,8.11,20.406 c-0.195,2.682-1.372,7.85-3.729,11.183c-2.352,3.337-8.108,6.673-8.108,6.673s6.801,1.438,11.578,5.036 c4.771,3.598,8.307,9.941,8.106,19.229C169.923,141.668,168.027,150.891,159.591,156.777z"
+                        ></path>
+                      </g>
+                    </g>
+                  </svg>
+                  BTC</span
+                >
+                <span class="crypto__rate"> 150,000.00 GEL </span>
+              </li>
+              <li>
+                <span class="crypto__name ethereum">
+                  <svg
+                    width="15px"
+                    height="15px"
+                    version="1.1"
+                    id="Layer_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    viewBox="0 0 226.777 226.777"
+                    enable-background="new 0 0 226.777 226.777"
+                    xml:space="preserve"
+                    fill="#000000"
+                  >
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g
+                      id="SVGRepo_tracerCarrier"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></g>
+                    <g id="SVGRepo_iconCarrier">
+                      <path
+                        fill="#0f8ae6"
+                        d="M113.313,0C50.732,0,0,50.732,0,113.313s50.732,113.313,113.313,113.313s113.313-50.732,113.313-113.313 S175.894,0,113.313,0z M111.844,188.386l-44.78-63.344l44.78,26.218V188.386z M111.844,141.976l-45.083-26.408l45.083-19.748 V141.976z M111.844,92.647l-43.631,19.11l43.631-73.306V92.647z M114.75,38.429l44.244,73.6L114.75,92.647V38.429z M114.75,188.386 V151.26l44.78-26.218L114.75,188.386z M114.75,141.977V95.821l45.116,19.762L114.75,141.977z"
+                      ></path>
+                    </g>
+                  </svg>
+
+                  ETH</span
+                >
+                <span class="crypto__rate"> 9,000.00 GEL </span>
+              </li>
+              <li>
+                <span class="crypto__name tether">
+                  <svg
+                    width="15px"
+                    height="15px"
+                    version="1.1"
+                    id="Layer_1"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    viewBox="0 0 226.777 226.777"
+                    enable-background="new 0 0 226.777 226.777"
+                    xml:space="preserve"
+                    fill="#24df86"
+                    stroke="#24df86"
+                  >
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g
+                      id="SVGRepo_tracerCarrier"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    ></g>
+                    <g id="SVGRepo_iconCarrier">
+                      <g>
+                        <path
+                          fill="#3ac99a"
+                          d="M127.329,100.328v16.979c-4.464,0.224-9.133,0.347-13.94,0.347c-5.223,0-10.278-0.143-15.087-0.411v-13.556 h-0.003v-3.307c-26.678,1.284-46.427,5.897-46.427,11.392c0,6.491,27.542,11.749,61.518,11.749 c33.974,0,61.518-5.258,61.518-11.749C174.907,106.196,154.587,101.533,127.329,100.328z"
+                        ></path>
+                        <path
+                          fill="#3ac99a"
+                          d="M113.389-0.001C50.767-0.001,0,50.763,0,113.387c0,62.621,50.767,113.39,113.389,113.39 c62.622,0,113.388-50.769,113.388-113.39C226.777,50.763,176.01-0.001,113.389-0.001z M127.327,132.638v50.016H98.298V132.57 c-31.075-1.798-54.321-9.026-54.321-17.674c0-8.646,23.246-15.873,54.321-17.674V83.207H58.779V54.179H166.85v29.028h-39.523 l0.002,13.948c31.654,1.684,55.474,8.989,55.474,17.741C182.802,123.65,158.983,130.956,127.327,132.638z"
+                        ></path>
+                      </g>
+                    </g>
+                  </svg>
+                  USDT</span
+                >
+                <span class="crypto__rate"> 2.70 GEL </span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

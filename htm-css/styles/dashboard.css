@@ -1,0 +1,372 @@
+main {
+  width: 100%;
+  padding: 0 32px;
+  background-color: #f4f4f4;
+}
+
+.user-data {
+  width: 100%;
+  background-color: #fff;
+  padding: 16px;
+  border: 1px solid var(--primary-color);
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  font-size: 32px;
+}
+
+.balance {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.balance__money {
+  color: var(--primary-color);
+  font-size: 64px;
+}
+
+.balance__title {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.balance_span {
+  font-size: 46px;
+}
+
+.user-data__client {
+  color: var(--primary-color);
+}
+
+.cards__wallet {
+  height: 210px;
+  width: 100%;
+  margin-top: 30px;
+  padding: 15px;
+  border: 1px solid var(--primary-color);
+  border-radius: 15px;
+  background-color: var(--secondary-color);
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-color) transparent;
+}
+
+.cards__wallet::-webkit-scrollbar:horizontal {
+  width: 20px;
+  cursor: pointer;
+}
+
+
+
+.progress-bars {
+  width: 100%;
+  margin-top: 20px;
+  padding: 32px;
+  background-color: #fff;
+  border: 1px solid var(--primary-color);
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  text-align: center;
+}
+
+.expenses {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.transactions {
+  width: 100%;
+  background-color: #fff;
+  padding: 16px;
+  border: 1px solid var(--primary-color);
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.transactions__heading {
+  color: var(--text-color2);
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.transaction__item {
+  width: 100%;
+  height: 30px;
+  margin: 3px 0;
+  padding: 5px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+}
+
+.transactions__header {
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.transactions__header-item {
+  width: 25%;
+  text-align: center;
+}
+
+.transactions__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.transaction {
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  border-radius: 30px;
+  color: var(--secondary-color);
+}
+.withdraw,
+.transfer {
+  background-color:var(--primary-color);
+}
+
+.deposit {
+  background-color: #82de6ec2;
+  color: #8d8d8d;
+}
+
+.transaction__data {
+  width: 25%;
+}
+
+.transaction-link{
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+.link-wrapper{
+    margin-top: 30px;
+    text-align: center;
+}
+
+.expenses__progress-bar {
+  width: 400px;
+  height: 40px;
+  border-radius: 30px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #82de6ec2;
+  accent-color: var(--primary-color);
+}
+
+.expenses__progress-bar::-webkit-progress-bar {
+  border-radius: 30px;
+  background-color: #82de6ec2;
+}
+
+.expenses__progress-bar::-webkit-progress-value {
+  background-color: var(--primary-color);
+  border-radius: 30px;
+}
+
+.expenses__progress-bar::-moz-progress-bar {
+  background-color: var(--primary-color);
+  border-radius: 30px;
+}
+
+.expenses-graph {
+  height: 50px;
+  margin-top: 20px;
+  display: flex;
+  background-color: #fff;
+  border-radius: 5px;
+}
+
+.expenses-graph__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8em;
+}
+
+.comunal {
+  width: 15%;
+  background-color: yellow;
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+}
+
+.groceries {
+  width: 40%;
+  background-color: #01d401;
+}
+
+.commision {
+  width: 10%;
+  background-color: orange;
+}
+
+.transfers {
+  width: 15%;
+  background-color: cyan;
+}
+
+.payments {
+  width: 20%;
+  background-color: red;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+.other{
+  background-color: black;
+}
+
+.expenses-graph-container {
+  flex: 2;
+}
+
+.caegoryes {
+  margin-top: 20px;
+  padding: 0 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.categoryes__name {
+  height: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.cyrcle {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.user-data__accounts{
+  font-size: 18px;
+}
+
+.user-data__wrapper{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+
+@media (max-width: 1300px){
+    main {
+      display: flex;
+      width: 70%;
+      flex-direction: column;
+    }
+    .user-data {
+      width: auto;
+      flex-direction: column;
+    }
+
+    .user-data > p {
+      width: auto;
+    }
+
+    .cards__wallet {
+      overflow: auto none;
+    }
+
+    .progress-bars {
+      flex-direction: column;
+      align-items: center;
+    }
+}
+
+@media (max-width: 768px){
+
+    main {
+      margin: 0px auto;
+      display: flex;
+      width: 100%;
+      flex-direction: column;
+    }
+
+    .user-data {
+      width: auto;
+      flex-direction: column;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .progress-bars {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cards__wallet {
+      width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+    }
+
+    .user-data__wrapper > p {
+      font-size: 18px;
+    }
+
+    .user-data__accounts {
+      font-size: 14px;
+    }
+
+    .balance__title {
+      font-size: 18px;
+    }
+
+    .balance_span{
+      font-size: 24px;
+    }
+
+    .balance__money{
+      font-size: 32px;
+    }
+    .progress-bars {
+      width: 100%;
+      padding: 16px;
+    }
+    .progress-bars__container {
+      width: 90%;
+    }
+
+    .expenses__progress-bar{
+      width: 100%;
+      height: 20px;
+    }
+    .transactions__header-item {
+      font-size: 10px;
+    }
+
+    .transactions__heading{
+      font-size: 16px;
+    }      
+
+    .transaction__data{
+      padding: 0 5px;
+      width: 20%;
+      font-size: 10px;
+      line-clamp: 1;
+    }
+} 

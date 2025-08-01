@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>კონტაქტი | ALT ბანკი</title>
+  <link rel="stylesheet" href="../styles/global.css">
+  <link rel="stylesheet" href="../styles/contact.css">
+</head>
+<body>
+  <section class="menu">
+    <nav class="menu__nav">
+        <div>
+            <div class="user">
+                <div class="user__icon">
+                    <img class="user__icon" src="../assets/images/user.jpg" alt="User Icon" /> 
+                </div>  
+                <div class="user__info">
+                    <div>
+                        <span class="user__name">ვახტანგ ვახტანგიძე</span>
+                    </div>
+                    <div>
+                        <span class="user__balance">ბალანსი: 456.78 GEL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h2 class="menu__heading">ნავიგაცია</h2>
+        <ul class="nav__list">
+            <li class="nav__list--item"><a class="nav-link" href="../dashboard.html">🏠 მთავარი</a></li>
+            <li class="nav__list--item"><a class="nav-link" href="./calculator.html">🧮 კალკულატორი</a></li>
+            <li class="nav__list--item"><a class="nav-link" href="./transactions.html">📊 ტრანზაქციები</a></li>
+            <li class="nav__list--item"><a class="nav-link" href="./services.html">🛠️ სერვისები</a></li>
+            <li class="nav__list--item"><a class="nav-link" href="./about.html">ℹ️ ჩვენს შესახებ</a></li>
+            <li class="nav__list--item active"><a class="nav-link active" href="./contact.html">📞 კონტაქტი</a></li>
+            <li class="user__menu--item"><a href="./profile.html" class="nav-link">👤 პროფილი</a></li>
+        </ul>
+    </nav>
+</section>
+
+  <main class="contact-page">
+    <div class="heading">
+      <h1><span class="heading-colors">ALT</span> ბანკი კონტაქტი</h1>
+      <p>ჩვენი ყველა ბანკინგ სერვისი თქვენი მოხერხებულობისთვის</p>
+    </div>
+
+    <h1>დაგვიკავშირდით</h1>
+    <p class="subtitle">ჩვენ ყოველთვის მზად ვართ დაგეხმაროთ. დაგვიკავშირდით უსაფრთხოდ.</p>
+
+    <!-- Quick Actions -->
+    <div class="quick-actions">
+      <div class="action-card" onclick="openChat()">
+        <i class="fas fa-comment-dots"></i>
+        <h3>ონლაინ ჩატი</h3>
+        <p>24/7 მხარდაჭერა</p>
+      </div>
+      <div class="action-card" onclick="callSupport()">
+        <i class="fas fa-phone-alt"></i>
+        <h3>დაგვირეკეთ</h3>
+        <p>032 2 123 456</p>
+      </div>
+      <div class="action-card" onclick="openBranchLocator()">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>ფილიალების ძიება</h3>
+        <p>მოგვძებნეთ ახლოს</p>
+      </div>
+    </div>
+
+    <!-- Secure Contact Form -->
+    <div class="contact-form">
+      <h2>🔒 უსაფრთხო შეტყობინება</h2>
+      <form id="secureForm">
+        <div class="form-group">
+          <label for="subject">თემა</label>
+          <select class="selects" required>
+            <option value="">აირჩიეთ თემა</option>
+            <option value="account">ანგარიშის პრობლემა</option>
+            <option value="card">ბარათის დაკარგვა/ქურდობა</option>
+            <option value="loan">სესხის საკითხი</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">შეტყობინება</label>
+          <textarea class="message" placeholder="შეიყვანეთ თქვენი შეტყობინება..." required></textarea>
+        </div>
+        <button class="btn-secure">
+          <i class="fas fa-paper-plane"></i> გაგზავნა
+        </button>
+      </form>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="faq-section">
+      <h2>ხშირად დასმული კითხვები</h2>
+      <div class="faq-item">
+        <button class="faq-question">როგორ შევატყობინო თაღლითობის შესახებ? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer">
+          <p>დაგვირეკეთ 24/7 თაღლითობის ცხელ ხაზზე <strong>032 2 123 456</strong> ან გამოგვიგზავნეთ შეტყობინება ზემოთ მოცემული ფორმით.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">რა საათებში მუშაობს მომხმარებელთა მხარდაჭერა? <i class="fas fa-chevron-down"></i></button>
+        <div class="faq-answer">
+          <p>ტელეფონით: ორშაბათი-პარასკევი 10:00-20:00. ონლაინ ჩატი ხელმისაწვდომია 24/7.</p>
+        </div>
+      </div>
+    </div>
+    <div class="map">
+      <h2>გვიპოვეთ აქ</h2>
+      <div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d841.0396953329456!2d44.880661833812695!3d41.70819179052791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40440d886a75da49%3A0x776fad84a987b10a!2s419%2C%20T&#39;bilisi!5e1!3m2!1sru!2sge!4v1752495249495!5m2!1sru!2sge" width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

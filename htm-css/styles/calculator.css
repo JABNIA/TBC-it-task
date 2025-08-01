@@ -1,0 +1,325 @@
+main {
+  width: 95%;
+  display: flex;
+  margin-left: 32px;
+  gap: 20px;
+}
+
+h2,
+h4 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+h4 {
+  margin: 20px 0 0;
+}
+
+label {
+  text-align: center;
+}
+
+.menu h2 {
+  color: #fff;
+  text-align: center;
+}
+
+.menu__heading {
+  text-align: left;
+}
+
+.widgets {
+  margin-top: 0;
+  margin-right: 20px;
+  width: auto;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.calculator__container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator {
+  width: 100%;
+  padding: 32px 0 0 5%;
+  border: 2px solid var(--primary-color);
+  border-radius: 15px;
+}
+
+.calculator__wrapper {
+  width: 100%;
+  display: flex;
+  gap: 193px;
+}
+
+.calculator__btn {
+  width: 300px;
+  flex-shrink: 0;
+  margin-top: 20px;
+}
+
+.calculator__btn > .btn {
+  width: 100%;
+}
+
+.selects {
+  width: 300px;
+  height: 40px;
+  margin: 15px;
+  padding: 3px 10px;
+  flex-shrink: 0;
+  font-size: 18px;
+  background-color: transparent;
+  border: 1px solid var(--primary-color);
+  border-radius: 5px;
+}
+
+.select__wrapper {
+  display: flex;
+  gap: 10px;
+}
+
+.selects__amount-input {
+  width: 70px;
+  height: 40px;
+  margin: 15px 0 0 0;
+  padding: 0 10px 0 0;
+  display: inline-block;
+  text-align: right;
+}
+
+.input-amount {
+  font-size: 16px;
+}
+
+.calculator__transaction {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+}
+
+.calculator__transaction-accounts {
+  display: flex;
+  align-items: left;
+  justify-content: flex-start;
+}
+
+.calculator__transaction-accounts > div {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: flex-start;
+}
+.calculator__transaction-label {
+  margin-top: 10px;
+  font-size: 24px;
+}
+.calculator__transaction-inputs {
+  display: flex;
+  gap: 13px;
+  justify-content: flex-start;
+  margin-bottom: 30px;
+  flex-direction: column;
+}
+
+.currency-exchange {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.calculator__convertation-inputs {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 13px;
+  margin-bottom: 30px;
+}
+
+.number-inputs {
+  width: 300px;
+  height: 40px;
+  margin: 0 15px 20px;
+  padding: 3px 0 0 10px;
+  text-align: left;
+  font-size: 16px;
+}
+
+.calculator__loan-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: center;
+}
+
+.calculator__loan-inputs-wrapper {
+  width: 50%;
+  margin: 15px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  text-align: center;
+}
+
+.loan-label {
+  font-size: 24px;
+}
+
+.loan-label-period {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+}
+
+.selectable {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  margin: 0 10px 0 0;
+}
+
+.selected::before {
+  content: "";
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--secondary-color);
+  margin: 5px;
+}
+input:focus {
+  outline: 1px solid var(--primary-color);
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: var(--primary-color);
+  cursor: pointer;
+  border-radius: 10px;
+  width: 30%;
+}
+
+.btn {
+  width: 300px;
+  height: 57px;
+  margin: 15px auto;
+  padding: 10px 0px;
+  flex-shrink: 0;
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: 5px;
+  font-size: 24px;
+  color: var(--secondary-color);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  border: 3px solid var(--primary-color);
+  cursor: pointer;
+}
+
+@media (max-width: 1300px) {
+  main {
+    margin: 0 auto;
+    width: 100%;
+    flex-direction: column-reverse;
+  }
+  .calculator__container {
+    margin: 0 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .calculator {
+    padding: 10px;
+    margin: auto;
+    width: 100%;
+  }
+
+  .calculator__wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+  }
+
+  .calculator__transaction-accounts {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .currency-exchange {
+    align-items: center;
+  }
+
+  .currency-exchange div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }  
+
+  .selects {
+    margin: 5px;
+    font-size: 16px;
+    width: 200px;
+    height: 30px;
+  }
+
+  .selects__amount-input {
+    margin: 5px;
+    font-size: 16px;
+    height: 30px;
+  }
+
+  .input-amount span {
+    font-size: 14px;
+  }
+
+  .number-inputs {
+    margin: 0;
+    width: 200px;
+    height: 30px;
+  }
+
+  .widgets {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .calculator__loan-inputs-wrapper {
+    width: auto;
+    margin: 0 auto;
+    flex-direction: column;
+    justify-content: center;
+}
+
+}
+
+@media (max-width: 768px) {
+  .calculator__container {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+}
